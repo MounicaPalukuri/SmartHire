@@ -1,0 +1,35 @@
+# Dependency directories
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build outputs
+dist/
+client/dist/
+build/
+
+# Local env files
+.env
+.env.local
+.env.*
+*.env
+client/.env
+server/.env
+
+# SQLite databases
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+server/prisma/dev.db
+
+# Resumes / Uploads
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Editor/System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
