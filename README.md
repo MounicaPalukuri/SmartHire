@@ -1,4 +1,4 @@
-# Skill Sage — AI Resume Screening & Job Matching Portal
+# SmartHire — AI Resume Screening & Job Matching Portal
 
 Skill Sage is a premium, two-sided recruitment platform that combines AI parsing and matching with a structured testing workflow. Candidates get an automated qualification channel, while recruiters receive highly ranked lists of applicant matches.
 
